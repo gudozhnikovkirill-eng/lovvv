@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Только для тебя ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars"></canvas>
+
+<!-- LOCK SCREEN -->
+<div class="lock-screen" id="lockScreen">
+  <h2>Введите нашу дату ❤️</h2>
+  <input type="password" id="passwordInput" placeholder="ддммгггг">
+  <button onclick="checkPassword()">Открыть</button>
+</div>
+
+<audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section class="content hidden">
+
+  <div class="slide">
+    <h1 class="fade-name">Для Надюшки</h1> <!-- ЗАМЕНИ ИМЯ -->
+  </div>
+
+  <div class="slide">
+    <h2 class="typewriter" data-text="С того дня, как ты появилась..."></h2>
+  </div>
+
+  <div class="slide">
+    <img src="photos/1.jpg">
+  </div>
+
+  <div class="slide">
+    <p>
+      Ты изменила мою жизнь.  
+      Сделала её глубже. Настоящей. Тёплой.
+    </p>
+  </div>
+
+  <div class="slide">
+    <img src="photos/2.jpg">
+  </div>
+
+  <div class="final-screen">
+    <div class="final-bg"></div>
+    <div class="final-content">
+      <div class="heart">❤️</div>
+      <h1 id="finalText" class="hidden">
+        Я люблю тебя.
+      </h1>
+      <button id="yesBtn" class="hidden">Скажи да ❤️</button>
+    </div>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

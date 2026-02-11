@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: black;
+  color: white;
+  overflow: hidden;
+}
+
+canvas {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -3;
+}
+
+/* LOCK */
+
+.lock-screen {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.lock-screen input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.lock-screen button {
+  padding: 12px 25px;
+  border-radius: 20px;
+  border: none;
+  background: crimson;
+  color: white;
+}
+
+/* CONTENT */
+
+.content {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+.slide, .final-screen {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 30px;
+}
+
+.slide img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+}
+
+.fade-name {
+  font-size: 28px;
+  animation: fadeIn 3s ease forwards;
+}
+
+.final-screen {
+  position: relative;
+  overflow: hidden;
+}
+
+.final-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('photos/3.jpg') center/cover no-repeat;
+  filter: brightness(0.4);
+  z-index: -1;
+}
+
+.heart {
+  font-size: 70px;
+  animation: heartbeat 1s infinite;
+}
+
+#yesBtn {
+  position: relative;
+  margin-top: 20px;
+  padding: 14px 30px;
+  border-radius: 25px;
+  border: none;
+  background: crimson;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
